@@ -1,0 +1,20 @@
+# Project 2: RAG Quiz Generator — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# PDF parsing
+pypdf>=4.0.0
+
+# Local embeddings
+sentence-transformers>=3.0.0
+
+# Qdrant Cloud client
+qdrant-client>=1.9.0
+
+# Schema validation
+pydantic>=2.0.0
+
+# Gemini LLM for generation
+google-genai>=1.0.0
+
+# Load .env file into environment
+python-dotenv>=1.0.0
