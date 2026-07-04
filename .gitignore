@@ -6,3 +6,5 @@ chroma_db/
 *.pdf
 *.md
 quiz_output.json
+!README.md
+!NOTES.md
